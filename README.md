@@ -6,6 +6,8 @@
 **Squad Size:** 2–3 Builders per Track  
 **Mentorship:** Weekly 90-minute live technical standups & code reviews (Gwendalynn Lim & Benjamin Lim) + async PR feedback  
 
+**Student workbooks:** [evecount.github.io/ntu-pace-sprints](https://evecount.github.io/ntu-pace-sprints/) — onboarding, Week 1–4 modules, track workbooks and rubric.
+
 ---
 
 ## Project Tracks
@@ -24,12 +26,12 @@ Full specifications are in [`NTU PaCE x Cybrdeck - Applied Industry Project Brie
 ## How to Fork & Submit Your Squad's Work
 
 1. **Fork this repository**
-   - Click **Fork** in the top-right corner of [`evecount/NTU_-Enterprise`](https://github.com/evecount/NTU_-Enterprise) to create your squad's copy under your GitHub account.
+   - Click **Fork** in the top-right corner of [`evecount/ntu-pace-sprints`](https://github.com/evecount/ntu-pace-sprints) to create your squad's copy under your GitHub account.
 2. **Clone your fork locally**
    ```bash
-   git clone https://github.com/<your-username>/NTU_-Enterprise.git
-   cd NTU_-Enterprise
-   git remote add upstream https://github.com/evecount/NTU_-Enterprise.git
+   git clone https://github.com/<your-username>/ntu-pace-sprints.git
+   cd ntu-pace-sprints
+   git remote add upstream https://github.com/evecount/ntu-pace-sprints.git
    ```
 3. **Create a branch for your track**
    ```bash
@@ -51,6 +53,6 @@ Full specifications are in [`NTU PaCE x Cybrdeck - Applied Industry Project Brie
    git commit -m "Cycle 1: <your squad summary>"
    git push -u origin squad/<track-number>-<your-team-name>
    ```
-   - On GitHub, click **Compare & pull request** targeting `evecount/NTU_-Enterprise:main` and fill out the PR checklist.
+   - On GitHub, click **Compare & pull request** targeting `evecount/ntu-pace-sprints:main` and fill out the PR checklist.
 
-> **Zero Real PII:** All fixtures in `*/data/synthetic/` are 100% synthetically generated (`seed=42`). Never commit real customer records, phone numbers, or API keys. Full SME datasets are unlocked only after squad opt-in.
+> **Zero Real PII:** All fixtures in `*/data/synthetic/` are 100% synthetically generated (`seed=42`). Never commit real customer records, phone numbers, or API keys. This sprint uses synthetic data only.

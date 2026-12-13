@@ -3,13 +3,15 @@
 Welcome to the **NTU PaCE × Cybrdeck Systems Applied Industry Project Sprints**.  
 Use this checklist to stay aligned across the 4-week sprint (~8 hours/week per learner, 2–3 builders per squad).
 
+**Student workbooks:** [evecount.github.io/ntu-pace-sprints](https://evecount.github.io/ntu-pace-sprints/) — the detailed Week 1–4 and track exercises live there; this playbook is the short checklist.
+
 ---
 
 ## Weekly Rhythm
 
 ### Cycle 1 (Weeks 1–2) — Exploration, Contracts & Baseline Logic
 - **Week 1:**
-  - Fork/branch `evecount/NTU_-Enterprise` and pick your track (`track-1` through `track-4`).
+  - Fork/branch `evecount/ntu-pace-sprints` and pick your track (`track-1` through `track-4`).
   - Open `notebooks/01_explore.ipynb` in your track to inspect the synthetic dataset (`data/synthetic/`).
   - Profile edge cases, missing fields, or baseline distributions.
 - **Week 2:**

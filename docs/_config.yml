@@ -1,0 +1,12 @@
+title: NTU PaCE Applied Industry Sprint Workbooks
+description: Four-week student workbooks for the NTU PaCE x Cybrdeck Applied Industry Sprint.
+# GitHub Pages builds this with its built-in Jekyll. No custom plugins,
+# no Node build, no theme gem to keep updated.
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
