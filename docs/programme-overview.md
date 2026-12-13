@@ -75,13 +75,13 @@ The sprint is led by Cybrdeck co-founders and industry mentors Gwen Lim and Benj
 
 <div class="team-grid">
   <section class="team-card">
-    <p class="team-initials" aria-hidden="true">GL</p>
+    <img class="team-photo" src="{{ '/assets/gwen-lim.jpg' | relative_url }}" alt="Portrait of Gwen Lim" width="480" height="600" loading="lazy">
     <h3>Gwen Lim</h3>
     <p class="team-role">Lead mentor, Cybrdeck co-founder</p>
     <p>Gwen leads the sprint sessions and helps squads turn a messy brief into a small, testable scope, then keep the evidence honest all the way to demo day.</p>
   </section>
   <section class="team-card">
-    <p class="team-initials" aria-hidden="true">BL</p>
+    <img class="team-photo" src="{{ '/assets/benjamin-lim.jpg' | relative_url }}" alt="Portrait of Benjamin Lim" width="480" height="600" loading="lazy">
     <h3>Benjamin Lim</h3>
     <p class="team-role">Co-mentor and reviewer, Cybrdeck co-founder</p>
     <p>Benjamin joins the reviews and helps squads pressure-test their builds, pull requests and explanations before they present.</p>
