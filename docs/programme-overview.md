@@ -69,7 +69,7 @@ This is applied project experience. It does not promise a grade, academic credit
 
 Mentor time is shared across the cohort, at about 3 to 4 hours a week in total. Bring running evidence and the smallest example that shows where you are stuck. That is how a short live session becomes useful.
 
-## Meet the teaching team
+## Meet the workshop team
 
 The sprint is led by Cybrdeck co-founders and industry mentors Gwen Lim and Benjamin Lim. Expect code review, scope questions, and a steady push toward a small thing that runs over a big thing that nearly runs.
 

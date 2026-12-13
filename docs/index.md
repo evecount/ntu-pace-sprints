@@ -40,14 +40,14 @@ These workbooks do not contain solutions. They tell you what to investigate, wha
 
 [Assessment rubric and mentor checkpoints](rubric.md)
 
-## Meet the teaching team
+## Meet the workshop team
 
 <div class="team-strip">
   <img src="{{ '/assets/gwen-lim.jpg' | relative_url }}" alt="Portrait of Gwen Lim" width="480" height="600" loading="lazy">
   <img src="{{ '/assets/benjamin-lim.jpg' | relative_url }}" alt="Portrait of Benjamin Lim" width="480" height="600" loading="lazy">
 </div>
 
-**Gwen Lim**, lead mentor, and **Benjamin Lim**, co-mentor and reviewer, are the Cybrdeck co-founders guiding the sprint. [Meet the teaching team](programme-overview.md#meet-the-teaching-team).
+**Gwen Lim**, lead mentor, and **Benjamin Lim**, co-mentor and reviewer, are the Cybrdeck co-founders guiding the sprint. [Meet the workshop team](programme-overview.md#meet-the-workshop-team).
 
 ## Weekly rhythm, per learner
 
