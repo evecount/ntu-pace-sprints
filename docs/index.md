@@ -6,7 +6,7 @@ title: Student Workbooks
 
 A 4-week applied sprint for DSAI learners, in squads of 2–3, at about **8 hours a week per learner**. Read the workbook here, build in your own fork.
 
-New here? Start with the [mini prospectus](prospectus.md): who it is for, what you build and leave with, the tracks, mentors, prerequisites, briefing, matching and FAQs, in one short read.
+New here? Start with the [Programme Overview](programme-overview.md): who it is for, what you build and leave with, the tracks, mentors, prerequisites, briefing, matching and FAQs, in one short read.
 
 [**Fork the starter repo**](https://github.com/evecount/ntu-pace-sprints/fork){: .cta}
 
