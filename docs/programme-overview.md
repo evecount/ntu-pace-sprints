@@ -69,9 +69,24 @@ This is applied project experience. It does not promise a grade, academic credit
 
 Mentor time is shared across the cohort, at about 3 to 4 hours a week in total. Bring running evidence and the smallest example that shows where you are stuck. That is how a short live session becomes useful.
 
-## Mentors
+## Meet the teaching team
 
-The industry mentors are **Gwen Lim** and **Benjamin Lim** from Cybrdeck. Expect code review, scope questions, and a steady push toward a small thing that runs over a big thing that nearly runs.
+The sprint is led by Cybrdeck co-founders and industry mentors Gwen Lim and Benjamin Lim. Expect code review, scope questions, and a steady push toward a small thing that runs over a big thing that nearly runs.
+
+<div class="team-grid">
+  <section class="team-card">
+    <p class="team-initials" aria-hidden="true">GL</p>
+    <h3>Gwen Lim</h3>
+    <p class="team-role">Lead mentor, Cybrdeck co-founder</p>
+    <p>Gwen leads the sprint sessions and helps squads turn a messy brief into a small, testable scope, then keep the evidence honest all the way to demo day.</p>
+  </section>
+  <section class="team-card">
+    <p class="team-initials" aria-hidden="true">BL</p>
+    <h3>Benjamin Lim</h3>
+    <p class="team-role">Co-mentor and reviewer, Cybrdeck co-founder</p>
+    <p>Benjamin joins the reviews and helps squads pressure-test their builds, pull requests and explanations before they present.</p>
+  </section>
+</div>
 
 ## Prerequisites
 

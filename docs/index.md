@@ -40,6 +40,10 @@ These workbooks do not contain solutions. They tell you what to investigate, wha
 
 [Assessment rubric and mentor checkpoints](rubric.md)
 
+## Meet the teaching team
+
+**Gwen Lim**, lead mentor, and **Benjamin Lim**, co-mentor and reviewer, are the Cybrdeck co-founders guiding the sprint. [Meet the teaching team](programme-overview.md#meet-the-teaching-team).
+
 ## Weekly rhythm, per learner
 
 - **1.5 h** live standup and code review — bring running evidence, not a status speech.
